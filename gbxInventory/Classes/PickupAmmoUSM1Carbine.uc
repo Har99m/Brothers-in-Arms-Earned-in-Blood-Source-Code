@@ -1,0 +1,27 @@
+class PickupAmmoUSM1Carbine extends Ammo;
+
+
+simulated function PostNetBeginPlay()
+{
+	Super.PostNetBeginPlay();
+	
+	SetStaticMesh(StaticMesh(DynamicLoadObject("s_military_us.Equipment.us_para_ammobag", class'StaticMesh')));
+}
+
+defaultproperties
+{
+    InventoryType=class'AmmoUSM1Carbine'
+
+    MessageClass=class'PickupMessagePlus'
+    PickupMessage="US M1 Carbine Ammo"
+//    PickupSound=Sound'PickupSounds.AssaultAmmoPickup'
+    PickupForce="PickupAmmoUSM1Carbine"  // jdf
+
+    AmmoAmount=100
+    MaxDesireability=0.240000
+
+	// GBX:najnaj
+//	StaticMesh=StaticMesh's_military_us.equipment.us_para_ammobag'
+    DrawType=DT_STATICMESH
+    bAcceptsProjectors=false
+}

@@ -1,0 +1,1 @@
+class MissionBoundaryWarning extends Volume;

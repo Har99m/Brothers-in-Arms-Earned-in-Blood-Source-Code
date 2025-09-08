@@ -1,0 +1,3 @@
+class CriticalEventLowPlus extends CriticalEventPlus;
+
+

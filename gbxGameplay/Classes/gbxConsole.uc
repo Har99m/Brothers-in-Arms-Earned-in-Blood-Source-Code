@@ -1,0 +1,3 @@
+class gbxConsole extends WindowConsole;
+
+
